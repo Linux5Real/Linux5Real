@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:56:20Z",
+  "generated_at": "2026-12-18T05:26:05Z",
   "repo_label": "Finance Signal Engine",
   "scan": {
     "tracked_files": 544,
@@ -16,12 +16,11 @@
   },
   "activity": {
     "total_commits": 1207,
-    "commits_last_30_days": 6,
+    "commits_last_30_days": 5,
     "contributors": 4,
     "last_commit_date": "2026-11-24",
     "activity_series": [
       0,
-      6,
       18,
       7,
       1,
@@ -81,6 +80,7 @@
       0,
       0,
       3,
+      0,
       0,
       0,
       0,
